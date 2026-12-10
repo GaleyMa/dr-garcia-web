@@ -16,6 +16,15 @@ function Layout() {
 
     return (
         <>
+            <div className={styles.topbar}>
+                <div className={styles.topbarContenido}>
+                    <a href="mailto:dr.edwin.cirugia@gmail.com" className={styles.topbarItem}>
+                        dr.edwin.cirugia@gmail.com
+                    </a>
+                    <span className={styles.topbarItem}>Torre Médica Otay, Tijuana</span>
+                </div>
+            </div>
+
             <nav className={styles.nav} aria-label="Navegación principal">
                 <Link to="/" className={styles.logo} onClick={cerrarMenus}>
                     <img src="/logo-barra-principal.png" alt="Dr. Edwin García Garrido, Cirujano General" />
