@@ -9,17 +9,16 @@
   /* casi negro — fondos oscuros */
   --color-acento: #3C8089;
   /* teal claro — detalles */
-  --color-coral: #E07A5F;
-  /* acento cálido — botones y enlaces */
-  --color-beige: #F8E3D0;
-  --color-claro: #F1F4F5;
-  /* fondo claro */
-  --color-gris: #A2B6B8;
-  /* gris-teal — texto secundario */
-  --color-seccion-alt: #f5f7fa;
-  /* gris de secciones alternas */
-  --font-titulos: 'Inter', sans-serif;
-  --font-cuerpo: 'Source Sans 3', system-ui, sans-serif;
+  --color-platino: #A8B5BD;
+  --color-mineral: #DCE3E7;
+  --color-claro: #F5F7F8;
+  --color-gris: #A8B5BD;
+  --color-seccion-alt: #E8EDF0;
+  /* Alias temporales para componentes aún no rediseñados. */
+  --color-coral: var(--color-marca-profundo);
+  --color-beige: var(--color-mineral);
+  --font-titulos: 'Libre Baskerville', Georgia, serif;
+  --font-cuerpo: 'Manrope', system-ui, sans-serif;
 }
 
 * {
@@ -34,6 +33,7 @@ h3,
 h4,
 .tituloSeccion {
   font-family: var(--font-titulos) !important;
+  font-weight: 400;
 }
 
 body,
@@ -42,7 +42,7 @@ a,
 span,
 li {
   font-family: var(--font-cuerpo);
-  letter-spacing: 0.04em;
+  letter-spacing: 0;
 }
 
 a {
