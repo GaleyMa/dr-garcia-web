@@ -1,3 +1,23 @@
+.topbar {
+    background: var(--color-mineral);
+    color: var(--color-marca-profundo);
+    font-size: .75rem;
+    border-bottom: 1px solid rgba(10, 61, 74, .08);
+}
+.topbarContenido {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .35rem 1.5rem;
+    padding: .35rem clamp(1.25rem, 4vw, 4rem);
+}
+.topbarItem { line-height: 1.5; }
+a.topbarItem:hover { text-decoration: underline; }
+@media (max-width: 600px) {
+    .topbarContenido { justify-content: center; text-align: center; }
+}
+
 .nav {
     display: flex;
     align-items: center;
